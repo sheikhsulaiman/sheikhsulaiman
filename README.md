@@ -210,33 +210,7 @@ My personal portfolio site — built from scratch, showcasing projects and skill
 
 ---
 
-<!-- ─── STATS ─── -->
 
-### GitHub stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=sheikhsulaiman&hide_border=true&background=0D1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=6e7681)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sheikhsulaiman&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=1a3a5c)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
 
 <!-- ─── FOOTER ─── -->
 
