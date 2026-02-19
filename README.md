@@ -1,7 +1,7 @@
 ﻿<!-- ─── HEADER ─── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1a1b27&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=E4FF30&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20and%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:BDE3C3,50:BDE3C3,100:BDE3C3&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=313647&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20and%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
 
 </div>
 
