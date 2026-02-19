@@ -1,7 +1,7 @@
 ﻿<!-- ─── HEADER ─── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1a1b27&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20and%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1a1b27&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=E4FF30&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20and%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
 
 </div>
 
@@ -216,9 +216,11 @@ My personal portfolio site — built from scratch, showcasing projects and skill
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sheikhsulaiman&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheikhsulaiman&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sheikhsulaiman&amp;theme=github_dark" height="170"/>
 
 </div>
 
