@@ -1,7 +1,7 @@
-<!-- ─── HEADER ─── -->
+﻿<!-- ─── HEADER ─── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1a1b27&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20%26%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1a1b27&height=180&section=header&text=Sheikh%20Sulaiman%20Sony&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Crafting%20digital%20experiences%20across%20web%20and%20mobile&descSize=16&descAlignY=56&descColor=8b949e" width="100%"/>
 
 </div>
 
@@ -193,18 +193,18 @@ My personal portfolio site — built from scratch, showcasing projects and skill
 <summary><b>More projects worth checking out</b></summary>
 <br/>
 
-| Project | Tech | What it does |
-|---|---|---|
-| [Text Editor](https://github.com/sheikhsulaiman/text-editor) | TypeScript · Plate.js | Rich text editor built with Plate JS |
-| [Linkbook](https://github.com/sheikhsulaiman/linkbook) | TypeScript | A Linktree clone for link aggregation |
-| [EzeePost](https://github.com/sheikhsulaiman/ezeepost) | TypeScript | Content posting platform |
-| [Straw Tech](https://github.com/sheikhsulaiman/straw-tech) | TypeScript | Tech-focused web application |
-| [WebDev Cleanup GUI](https://github.com/sheikhsulaiman/WebDevCleanupGUIWindows) | C# | Windows GUI tool to clean up dev artifacts |
-| [Flight Ticket App](https://github.com/sheikhsulaiman/flight_ticket_app) | Flutter · Dart | Flight booking mobile UI |
-| [Pokemon](https://next-pokemon-app.netlify.app/) | TypeScript · Next.js | Pokédex app with SSR |
-| [JLPT N3 Guide](https://github.com/sheikhsulaiman/jlpt-n3-guide) | HTML | Japanese Language Proficiency Test study guide |
-| [Next Auth Template](https://github.com/sheikhsulaiman/next-auth-template) | TypeScript | Reusable Next.js authentication starter |
-| [PHP Docker Todo](https://github.com/sheikhsulaiman/php-docker-todo-app) | PHP · Docker | Containerized PHP todo application |
+| Project                                                                         | Tech                  | What it does                                   |
+| ------------------------------------------------------------------------------- | --------------------- | ---------------------------------------------- |
+| [Text Editor](https://github.com/sheikhsulaiman/text-editor)                    | TypeScript · Plate.js | Rich text editor built with Plate JS           |
+| [Linkbook](https://github.com/sheikhsulaiman/linkbook)                          | TypeScript            | A Linktree clone for link aggregation          |
+| [EzeePost](https://github.com/sheikhsulaiman/ezeepost)                          | TypeScript            | Content posting platform                       |
+| [Straw Tech](https://github.com/sheikhsulaiman/straw-tech)                      | TypeScript            | Tech-focused web application                   |
+| [WebDev Cleanup GUI](https://github.com/sheikhsulaiman/WebDevCleanupGUIWindows) | C#                    | Windows GUI tool to clean up dev artifacts     |
+| [Flight Ticket App](https://github.com/sheikhsulaiman/flight_ticket_app)        | Flutter · Dart        | Flight booking mobile UI                       |
+| [Pokemon](https://next-pokemon-app.netlify.app/)                                | TypeScript · Next.js  | Pokédex app with SSR                           |
+| [JLPT N3 Guide](https://github.com/sheikhsulaiman/jlpt-n3-guide)                | HTML                  | Japanese Language Proficiency Test study guide |
+| [Next Auth Template](https://github.com/sheikhsulaiman/next-auth-template)      | TypeScript            | Reusable Next.js authentication starter        |
+| [PHP Docker Todo](https://github.com/sheikhsulaiman/php-docker-todo-app)        | PHP · Docker          | Containerized PHP todo application             |
 
 </details>
 
